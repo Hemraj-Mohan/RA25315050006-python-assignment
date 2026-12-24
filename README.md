@@ -27,7 +27,7 @@ Managing daily expenses is important for understanding personal spending habits.
 ## 4. Technologies Used
 
 - Python 3
-- GitHub
+- GitHub.
 
 ## 5. Python Concepts
 
